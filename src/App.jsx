@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState, useEffect } from 'react';
 import { supabase } from "./supabaseClient.js";
 import {
   BookOpen, Calculator, ChartNoAxesColumnIncreasing, ChevronRight,
